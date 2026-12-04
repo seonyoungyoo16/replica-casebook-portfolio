@@ -1,0 +1,17 @@
+<!doctype html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>화면을 옮겨온 기록</title><link rel="icon" href="data:,">  <script type="module" crossorigin src="/replica-casebook-portfolio/assets/index-DKZnALTB.js"></script>
+  <link rel="stylesheet" crossorigin href="/replica-casebook-portfolio/assets/index-DFB53k-O.css">
+</head><body>
+<main class="room" data-scene="closed" data-layout="spread" data-page="0"><h1 class="sr-only">화면을 옮겨온 기록</h1>
+ <div class="side-fill left" aria-hidden="true"></div><div class="side-fill right" aria-hidden="true"></div>
+ <div class="illustration"><img src="/replica-casebook-portfolio/reading-room/reading-room-crossed.png" width="1672" height="941" alt="빨간 구두를 신고 다리를 꼰 채 책을 읽는 사람"><div class="lamp-glow" aria-hidden="true"></div><div class="light-cone" aria-hidden="true"></div><button class="book-hit" id="open-book" aria-label="그림 속 빨간 책 펼치기"><span>펼쳐 읽기</span></button></div><div class="room-shade" aria-hidden="true"></div>
+ <section class="reading" aria-label="화면을 옮겨온 기록" hidden>
+  <div class="reading-controls">
+   <nav class="top-navigation" aria-label="책 선택"><div class="project-choices"><button data-project="01-ohou">오늘의집</button><button data-project="02-youtube">유튜브</button></div><div class="section-tabs" role="tablist" aria-label="읽을 내용"><button role="tab" id="results-tab" aria-selected="true" aria-controls="book-pages">결과 화면</button><button role="tab" id="appendix-tab" aria-selected="false" aria-controls="book-pages">부록</button></div><button id="close-book">덮기</button></nav>
+   <div class="reading-tools"><select id="page-select" aria-label="읽을 화면"></select><select id="device" aria-label="기기"><option value="desktop">PC</option><option value="mobile">모바일</option></select><button id="inspect">크게 보기</button><button id="proof" hidden>작업 근거</button></div>
+  </div>
+  <div class="reader-viewport" id="book-pages" role="tabpanel" aria-labelledby="results-tab"><div class="reader-space"><div class="book-object"><div class="book-host"></div></div></div><div class="page-navigation" aria-label="페이지 이동"><button class="page-turn previous-page" id="previous-page" type="button" aria-label="이전 페이지" aria-controls="book-pages" title="이전 페이지" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></button><output id="page-location" aria-label="현재 페이지">—</output><button class="page-turn next-page" id="next-page" type="button" aria-label="다음 페이지" aria-controls="book-pages" title="다음 페이지" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg></button></div><p class="book-loading" id="render-loading" role="status" hidden>책을 펼치는 중…</p><p class="book-error" id="render-error" role="alert" hidden>지면을 불러오지 못했습니다.<button id="retry-render">다시 불러오기</button></p></div>
+ </section>
+ <p class="sr-only" id="status" aria-live="polite"></p>
+</main>
+<dialog class="capture-paper" id="capture"><button class="paper-close" id="close-capture">닫기</button><div class="capture-controls"><button id="actual-size">원본 크기</button></div><div class="capture-viewport"><img alt="완성 화면의 고해상도 캡처"></div><p>고해상도 캡처 · DPR 2</p></dialog>
+<dialog class="contents-paper evidence" id="evidence"><button class="paper-close" id="close-evidence">닫기</button><h2>작업 기록</h2><div id="proof-body"></div></dialog></body></html>

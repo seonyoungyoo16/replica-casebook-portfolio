@@ -1,0 +1,22 @@
+import fs from 'node:fs/promises';import path from 'node:path';import crypto from 'node:crypto';import {fileURLToPath} from 'node:url';
+import {BASE,sanitize,assertPublishable,safeAsset} from './publication.mjs';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),docs=path.join(root,'docs'),arg=process.argv.indexOf('--source');
+if(arg<0||!process.argv[arg+1])throw Error('Pass --source with the validated portfolio dist directory');
+const source=await fs.realpath(process.argv[arg+1]);
+const manifest=JSON.parse(await fs.readFile(path.join(source,'casebook/manifest.json'),'utf8')),book=sanitize(manifest),html=await fs.readFile(path.join(source,'index.html'),'utf8');
+if(book.status!=='approved'||book.scope.expectedScreens.length!==85)throw Error('Unapproved source');
+const publicJSON=JSON.stringify(book);assertPublishable(publicJSON,'book manifest');
+const assets=new Set(book.issues.flatMap(i=>i.pages.flatMap(p=>[p.src,p.raw].filter(Boolean))).map(safeAsset));
+for(const match of html.matchAll(/(?:src|href)="(\/book-preview\/[^"#]+)"/g))assets.add(safeAsset(sanitize(match[1])));
+for(const name of ['KoPubBatang-Regular.ttf','KoPubBatang-Bold.ttf','KoPubBatang-OFL.txt'])assets.add('reading-room/fonts/'+name);
+for(const name of ['leafthrough-LICENSE','three-LICENSE'])assets.add('licenses/'+name);
+assets.add('reading-room/reading-room-crossed.png');
+if(docs!==path.join(root,'docs')||!docs.startsWith(root+path.sep))throw Error('Unsafe output directory');
+await fs.rm(docs,{recursive:true,force:true});await fs.mkdir(docs,{recursive:true});
+const write=async(name,bytes)=>{const dest=path.resolve(docs,name);if(!dest.startsWith(docs+path.sep))throw Error('Unsafe output');await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,bytes);};
+await write('index.html',sanitize(html));await write('casebook/manifest.json',publicJSON);await write('.nojekyll','');
+for(const name of assets){let bytes=await fs.readFile(path.join(source,name));if(/\.(?:js|css|html|txt)$/.test(name)){const text=sanitize(bytes.toString('utf8'));assertPublishable(text,name);bytes=Buffer.from(text);}await write(name,bytes);}
+const files=[];async function visit(folder){for(const entry of await fs.readdir(folder,{withFileTypes:true})){const p=path.join(folder,entry.name);if(entry.isDirectory())await visit(p);else{const bytes=await fs.readFile(p);files.push({path:path.relative(docs,p).replaceAll('\\','/'),bytes:bytes.length,sha256:crypto.createHash('sha256').update(bytes).digest('hex')});}}}await visit(docs);
+const report={base:BASE,preparedOn:'2026-12-05',screenCount:85,pages:book.issues.reduce((n,i)=>n+i.pages.length,0),fileCount:files.length,totalBytes:files.reduce((n,f)=>n+f.bytes,0),privateSourcePathsIncluded:false,originalIllustrationIncluded:false,files:files.sort((a,b)=>a.path.localeCompare(b.path))};
+await fs.writeFile(path.join(root,'publication-manifest.json'),JSON.stringify(report,null,2));
+console.log(JSON.stringify({base:BASE,files:report.fileCount,bytes:report.totalBytes,screens:report.screenCount,pages:report.pages}));

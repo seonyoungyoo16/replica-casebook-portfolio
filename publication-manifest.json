@@ -1,0 +1,1857 @@
+{
+  "base": "/replica-casebook-portfolio/",
+  "preparedOn": "2026-12-05",
+  "screenCount": 85,
+  "pages": 273,
+  "fileCount": 369,
+  "totalBytes": 414805735,
+  "privateSourcePathsIncluded": false,
+  "originalIllustrationIncluded": false,
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "assets/index-DFB53k-O.css",
+      "bytes": 13614,
+      "sha256": "6264eca3e24361a002541a9808d6085f8718bb091a0211ed9e83ccc44a7efc3a"
+    },
+    {
+      "path": "assets/index-DKZnALTB.js",
+      "bytes": 619679,
+      "sha256": "b7c48d520a4882e1db3ec797c9d851241c19797f56c69c2fc3f3a686a0d14e3b"
+    },
+    {
+      "path": "casebook/manifest.json",
+      "bytes": 369391,
+      "sha256": "de571e76e420d891ce380191753a1bfd2fdacc938dcaab31ffeda9dc88c3e501"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-000.png",
+      "bytes": 64336,
+      "sha256": "c555e91861ea12991b24ea9c3bb02c7cc48c358047cf4c824eb02f35545e51c9"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-001.png",
+      "bytes": 2896117,
+      "sha256": "cc0a6b6600ccac4d91ca9611aa2aede09810df7df213069f71b6648b28b044d2"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-002.png",
+      "bytes": 2849626,
+      "sha256": "9dff20fdd01f40c49c1693d437aacdaa8bc365b0bcd8ee1574fc40876a62babf"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-003.png",
+      "bytes": 2890074,
+      "sha256": "278e52f7655c9a2dcd62a6e8e9315efc04033e3a2ccae5acf40d76e238f87667"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-004.png",
+      "bytes": 1201491,
+      "sha256": "3919129607df948ed08a61894a196add3350732b34d7f663eeea3e8614723345"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-005.png",
+      "bytes": 1723949,
+      "sha256": "5c6a981ff5e6a51616b70df478344b706970f0fbefdb385430e8471474ba8638"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-006.png",
+      "bytes": 1966332,
+      "sha256": "72f18492bdee075561a9f0b8c1e8f085e03b8a41f3b2023f783abbdac09713d8"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-007.png",
+      "bytes": 1814376,
+      "sha256": "e7a21c82b64236c97a1bf9458250a30319c02518347406ee11535282520bd78a"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-008.png",
+      "bytes": 2814052,
+      "sha256": "db6655ddb17445117c5616f0805b5f7cb065abfafb41d33bd384d7928f8bb099"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-009.png",
+      "bytes": 1979116,
+      "sha256": "61a862d1b3d14f7513ecf90e5dc9f49dc5cc5e76c6ffc052f105f1b70a86a62d"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-010.png",
+      "bytes": 2582494,
+      "sha256": "cc7738ecce1973fc8aeb9f4756c464fadbeb4fc8f503e903dc55bec9f6c82429"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-011.png",
+      "bytes": 2801967,
+      "sha256": "7dd4d01c899f8bb8d9bae1047272cf8fac5a93dc1d5ca615c171ab064b7c43bd"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-012.png",
+      "bytes": 1080452,
+      "sha256": "596283f65bda4d3813eb7ce96a8572122ed70cf6b891dd66a8a1c76df01ec068"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-013.png",
+      "bytes": 2136579,
+      "sha256": "42ebd03324cd7aa05532c74b67dd575b5309cec3f9c81916b38e9c2427a87b40"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-014.png",
+      "bytes": 2127333,
+      "sha256": "fdb6024be2a52e7ae1edf131c1ccd1d48a41be7811d6f9fbc16a9f3b6ac339a0"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-015.png",
+      "bytes": 2216012,
+      "sha256": "8733dee1f3c0442db79f51dd048cb723bcc9f8a53bc1b5c77487bc87a7031f10"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-016.png",
+      "bytes": 1575817,
+      "sha256": "890744a61802ccaafd082a65c63ec4d36580f17451420cbe4f8965f74327ddcc"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-017.png",
+      "bytes": 3045325,
+      "sha256": "c891bffaa38f5763715f5deb7958a13f89131629a174d2d7ba77f995743caa3d"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-018.png",
+      "bytes": 1186003,
+      "sha256": "857812dc5ec563c0f0f7333a0a515ce1133a084ae30276a97e850d19853149ef"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-019.png",
+      "bytes": 2030386,
+      "sha256": "5df14acc00bc1da25fca6f7eb3cd3f32d4caf0d3c08d91cbd96bcf9455b85e39"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-020.png",
+      "bytes": 997932,
+      "sha256": "fe5e802a1fe36299643c3ffccf6de12b7e88f69a12aca5a1adf64bb347d0b018"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-021.png",
+      "bytes": 1300791,
+      "sha256": "6ff2d0504344a5f5c7fc60d86feb247994caaa5136a8835ef03d1b13e250624c"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-022.png",
+      "bytes": 2195322,
+      "sha256": "9e6f3f477744a867cd3b6d1ef22503a93885b8d6a1a9266d04d0c0bc5ef00fda"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-023.png",
+      "bytes": 2569844,
+      "sha256": "367f38f67c5df1da1cf3299958ce2694c0f1af099b9454e95b6fd05bf94c649a"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-024.png",
+      "bytes": 2103539,
+      "sha256": "ee27d4f7b7ea84ec7b6a0cd13e11688a08ca06b28c0b173d72fe625ba4f51e7b"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-025.png",
+      "bytes": 2489403,
+      "sha256": "9daaa37a40e92608e07a756a953b18147af7a463a7cb93c82dba5d39736cad75"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-026.png",
+      "bytes": 2396349,
+      "sha256": "c764e441341c634c39134ee81f961ae6025ad475f93021b75cc72a2581e34676"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-027.png",
+      "bytes": 856552,
+      "sha256": "042f14bcac40acb7cbd939c0b79342382bb5a16e2faec994dc617cc12dc2e5c9"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-028.png",
+      "bytes": 387159,
+      "sha256": "38cc2caeb4c91754bbbcaeb64bf3b33e6cfb1810545e66ff29e5ed0f2489afbf"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-029.png",
+      "bytes": 1530262,
+      "sha256": "1073c08bbdf697035a0a722554625da2bd3e89f3b5673c6a75c958c40cc1776d"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-030.png",
+      "bytes": 963446,
+      "sha256": "67ddc43e6189d7069438a1d110bba728cd06a047932f5752507073dc6f7b8157"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-031.png",
+      "bytes": 1747366,
+      "sha256": "d9ccdd2e6ced8a5721ce270aa5e3c5fa581439ed7fcb97b9dfde266d6aaa2964"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-032.png",
+      "bytes": 576508,
+      "sha256": "95d202eda54b4696a773babb4b7e5267f91eea707f7b68b2e12721ed86c94841"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-033.png",
+      "bytes": 1751642,
+      "sha256": "e2cdf45fb96e6afcc49d876c768ad63bbb43051577f8393d192be87ac1b3e9e8"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-034.png",
+      "bytes": 1042262,
+      "sha256": "384c09281d9d30ffd4514dbb003fb9a9e611b8ffc3ecf56aa4b8a2d4d5feca43"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-035.png",
+      "bytes": 515824,
+      "sha256": "a228b45ef842e3db080a7110603d631f7a9ee354788c57773f9d80633a5eabe1"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-036.png",
+      "bytes": 280940,
+      "sha256": "16bd7616f6545d4588e81579334c77cd54dc105535f6ce72af0bb694652afae9"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-037.png",
+      "bytes": 1494607,
+      "sha256": "d9a0104228a6349786c8344f72c25e3e7e9b67c0ee64d37ea09d522737696615"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-038.png",
+      "bytes": 838424,
+      "sha256": "ca23810930bb746ca12585b33ca716a82df4a689b04e77da89598a177a6e82a1"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-039.png",
+      "bytes": 2605520,
+      "sha256": "64e146e8c71dee255a6822acad0d9b210c8e4ac0a665096ea277dbfe27592caf"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-040.png",
+      "bytes": 2412895,
+      "sha256": "cd8b8dce0963c0ef7b264074d237d0edbb180979050827ff1d659df276b71d9d"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-041.png",
+      "bytes": 2156860,
+      "sha256": "649dc802bafdec8fa4d99f50b474c027e07982af87f7a09dd65d970f7dbfbc8c"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-042.png",
+      "bytes": 1992432,
+      "sha256": "75f024e869226bb28bd1093f2f7a6023c8721dbbeb78922c623d97ca27cbb105"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-043.png",
+      "bytes": 990784,
+      "sha256": "90f3f5184a47cf0dd1a537caf1835cb1b216b414075e1676fb5fbe7430152360"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-044.png",
+      "bytes": 558085,
+      "sha256": "2f5aed941dbfcad0c95057d019291895c4a1bcf6eca9c6a82b6063f814034da9"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-045.png",
+      "bytes": 1430293,
+      "sha256": "cdd267955b186417bcef37df34ba8ccc5bdccee8049c09adc13c4bc9dc7aa16b"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-046.png",
+      "bytes": 1493030,
+      "sha256": "90de21496202a1353ad92623b4b9ff56c074e12500e214c34c85df1ec44b2bf8"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-047.png",
+      "bytes": 261565,
+      "sha256": "e35ad0c8b13a1f0b3876a3af3a23678458d36d0436d5da428176daf2cf5a612a"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-048.png",
+      "bytes": 455878,
+      "sha256": "4f901852baacb22b145754703c453ef09e5cc128fd0293151b060a769c09b61a"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-049.png",
+      "bytes": 621495,
+      "sha256": "3385dd96607c5bb1c5afcde3bfd461101a1b98d64763543d859c648bafbf13bf"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-050.png",
+      "bytes": 654091,
+      "sha256": "95a1d8099140921c019ed6a494d8866dcaac0aca38796b3c693f8e388264bea7"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-051.png",
+      "bytes": 653006,
+      "sha256": "9b8d23c396805a22fdaa436663ee2951bd6b8a78765e2d9deb92bb7cd2eb7c90"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-052.png",
+      "bytes": 459175,
+      "sha256": "9f0f7a0f0e078e9b55fad07f1895745b0369cfc3661ef75b94834bd742ff6469"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-053.png",
+      "bytes": 407913,
+      "sha256": "802c533b6bcfea818d4e71e654a56306f427259884ac1c000b708f3f45215019"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-054.png",
+      "bytes": 392132,
+      "sha256": "e0ec501ddb6c811f70bc440107e2c2548c0001485951e3fd102590ec92c201fd"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-055.png",
+      "bytes": 379038,
+      "sha256": "765fb5ccd77bcd385eebaab3491a178e9ad78f935be4a312b54ae045191832bf"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-056.png",
+      "bytes": 386838,
+      "sha256": "69d41bee940ae41bf1fc106ea67bd2bf9d10cedced2d9c39ecb8b9d8da7e1fca"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-057.png",
+      "bytes": 408715,
+      "sha256": "9f600f37b893daa76588fa2eaf0ec6367514975f28580c52b2d7f455bab16ea8"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-058.png",
+      "bytes": 389082,
+      "sha256": "ea5072f81ec9bb91d7831940a6e005a53eacd87a745b6189afcd874e5189bbb0"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-059.png",
+      "bytes": 367846,
+      "sha256": "4b64d60d073700ae11be72d29d127f9331e87869c26477c8b487cecfbce5ba2f"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-060.png",
+      "bytes": 390299,
+      "sha256": "dedb4de494299d0eddf18663a5d48ca8c55927d4ee9c291c82461d9cc5eefdd8"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-061.png",
+      "bytes": 359830,
+      "sha256": "3a5fe9de873566b3dca38f19d360b0d05eb3f71d07f9bb616771efb005505177"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-062.png",
+      "bytes": 334556,
+      "sha256": "75c9468030b860caf77fd37cf673a0e091e96f03eb6ad45b8740935e4848b8a0"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-063.png",
+      "bytes": 426058,
+      "sha256": "338c8521fc95d086de414959b4cf5620eac865ce2bda5e461654bf4af04a4039"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-064.png",
+      "bytes": 422304,
+      "sha256": "954d8845573cc003a5a2e65c41c49131eee8a87f2276e45f4dd20bc28a829f36"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-065.png",
+      "bytes": 356389,
+      "sha256": "70d0756181743158b2bfd19408a673b48bc358c87dd5ec27f6d2ef90f78289d9"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-066.png",
+      "bytes": 396363,
+      "sha256": "5991857fcade1d73a79f38b99f301ae75d0e527e33fbdac4d6255354377594ae"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-067.png",
+      "bytes": 409653,
+      "sha256": "2352944886b842588840ca832a7f03dd2541b8baf410c03af61b273653397a86"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-068.png",
+      "bytes": 400159,
+      "sha256": "addb5396a7db46f8ca6aa44309b74d4b915afcd82feb26527bd5bb455a383095"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-069.png",
+      "bytes": 414043,
+      "sha256": "0747aab6e6015d8a43c34a42f197f6529424e77c42be2d03678a140f4a61c45f"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-070.png",
+      "bytes": 402013,
+      "sha256": "3f8cf3856a8f658d2c8ae9054e2c5c7432d1bcbab5f75c0f151ab3c1cb623d79"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-071.png",
+      "bytes": 355948,
+      "sha256": "c9eadebb18635fbe3159b0447b1d3d03c06ba22c7bd293dd1af8f7bd55d82e85"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-072.png",
+      "bytes": 412645,
+      "sha256": "a039cab41e23cd7750fa328a80072158a1bc22af8cae6e7be2ce358a02c6ed7f"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-073.png",
+      "bytes": 426753,
+      "sha256": "33698bf302e579026951e6154ee4d16db8526aa709cca7014aa62dac0fe502bc"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-074.png",
+      "bytes": 396863,
+      "sha256": "18cd13058889cea7a3f8b10db7f4a3eb89d139fb838eaa111df0b64d0c40043a"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-desktop-075.png",
+      "bytes": 250069,
+      "sha256": "ccfde694d5176134199fe333fffc65f072386db17097e166ccf6dbd183900c67"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-000.png",
+      "bytes": 57474,
+      "sha256": "580d1fcd0c3ca94f1ac6278477f263d9b341db719dbc89aa64961dbd62ae3d83"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-001.png",
+      "bytes": 1955994,
+      "sha256": "4f74bd86ceac93c958c472bc5f507d941ea1bc26b35bb28d532440f39e4d420f"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-002.png",
+      "bytes": 219876,
+      "sha256": "4ae2f484757a87627d695ec88348cb2c5f69fe58c83ad1eb32d18abac2ec686b"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-003.png",
+      "bytes": 1568988,
+      "sha256": "6826d0c22e677f4743dcc3e3ceb54a99ffcb2611d05063bc24ffb5f3776ddd7c"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-004.png",
+      "bytes": 1897711,
+      "sha256": "64a1fba90db2888db6a1b01baa388a1ef187875df26591eeed5d5cd4b92f1d88"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-005.png",
+      "bytes": 2401813,
+      "sha256": "74ae46b6971adb63b1411884fdc1268d802e66e3119307a4020e4695e745babf"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-006.png",
+      "bytes": 2239161,
+      "sha256": "fe08f54f4a75032148da5f576915c3dc88c68b27e9c95f8a6958ffaddb46297a"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-007.png",
+      "bytes": 2156959,
+      "sha256": "1f74ff0f6826b46884a3c3610759175af529dca56687ab00bc2ec0726edea5b9"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-008.png",
+      "bytes": 1728778,
+      "sha256": "8cb4e3675ecef069cc1b429031e06e6468de5786f0139bc0dca1d9b59c470d0f"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-009.png",
+      "bytes": 3443475,
+      "sha256": "701bde8ca3652c59c7a899bf9076b5f6d31359d6aec179edbc3500009fd707a9"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-010.png",
+      "bytes": 2589397,
+      "sha256": "a021e124767cf6b069528bd7e2554545641a62ea04526d9aca6e17f60f9d3e4b"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-011.png",
+      "bytes": 1422664,
+      "sha256": "e89102351673f737ce1503d16da6ab47bf4bd4a3acf361b08143bfc2ef3c41e5"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-012.png",
+      "bytes": 2367090,
+      "sha256": "24a04f753cf0cbc2e2f6a4629297d5f98a6f9c368df520cce7228ae9c072c5fd"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-013.png",
+      "bytes": 2275316,
+      "sha256": "b9eea8b6762f13f8a48e19a7210d2b027487aa12e8ff5f663db456718b49b462"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-014.png",
+      "bytes": 860853,
+      "sha256": "4d592764a4a44973e7a3b0a5e62e2646baa5bd2398925cfeab8f4bc7a22144bc"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-015.png",
+      "bytes": 1083376,
+      "sha256": "b026a6ed9716a84c54656abec1fad7e60caa8c1bf4e7ea092fcb0461512830c4"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-016.png",
+      "bytes": 1026971,
+      "sha256": "ac2c65051ba16f66bda0cf8d16805e708769308eea64dc1bca0ea1f706b8e479"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-017.png",
+      "bytes": 1224078,
+      "sha256": "e97a54e0e1abd780038e01579d6c3fdb7ba829fd8eac7d2cf07a1e2e98178c62"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-018.png",
+      "bytes": 645607,
+      "sha256": "b24c6596bcb43f8eaf576dbdbcbf983bb7d7df487d33c529dc8d1418e52b6719"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-019.png",
+      "bytes": 1130533,
+      "sha256": "04b3568763b2df531db756ae4d3e459062030e9e5d8a762de6b4ed05090b703f"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-020.png",
+      "bytes": 1834946,
+      "sha256": "63c31756738638a37f59e8e28b85207940fff0428400dc95bf5b8b9b9a344499"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-021.png",
+      "bytes": 2676777,
+      "sha256": "fa0210a988b0126d66bd0a553ad45a2d6fa0ecd3da77431134be597320de6769"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-022.png",
+      "bytes": 1062853,
+      "sha256": "47e6c74d1a569af80b52d5bef46dea1567294f1857a8a95001d6f3fe0cedd77f"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-023.png",
+      "bytes": 270511,
+      "sha256": "1e4169f312f5a8af4b930a875871f9bb2015c32016f96dd7dc7fbbb043256ad3"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-024.png",
+      "bytes": 486290,
+      "sha256": "302011c574e76420063952ceb31c8f08f5bc42140e1b5c0dd124f61ab883e813"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-025.png",
+      "bytes": 508271,
+      "sha256": "f696591a4c84f18e8419903647f39023f67b711951dc3f109ba46181e32c1762"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-026.png",
+      "bytes": 201754,
+      "sha256": "f760d7d64e6cf520e36bd3806de01553aa6efb12a9aca7aa4259a46721180a55"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-027.png",
+      "bytes": 392265,
+      "sha256": "0101cd8a6e22762128862edb9f1989efba1d1afcb60c098f555c8fd6b4157630"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-028.png",
+      "bytes": 369308,
+      "sha256": "de5f5eea9a4d3992c73745afc97b072f449144d8c294379fce05b7f71e595c0b"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-029.png",
+      "bytes": 376348,
+      "sha256": "f2391a99fda06dc461c1f12b205dc3698f78f4a0dfd8b9398a0822b919b3fcfc"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-030.png",
+      "bytes": 399127,
+      "sha256": "ca378063fcca9151cf1d17d15584a860d7ac627412e2acef2741035670acd3ff"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-031.png",
+      "bytes": 473444,
+      "sha256": "05053b913da29833fb56c148a06ba0e37ae191d13d72aa175706e088c928c744"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-032.png",
+      "bytes": 439020,
+      "sha256": "8852323a8543aa45d1e5a73753869dcd3ab94f877f94053c2a92d40e27acb117"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-033.png",
+      "bytes": 409142,
+      "sha256": "ba09646cb8896f1aa52bb5ab47ce109531e3926b93ffbc2585313df5b9a02e3a"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-034.png",
+      "bytes": 395648,
+      "sha256": "d5a62b43c0f1cc52c4f41ee6d7eba0e892bee4843819a54fc301a9424214d12b"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-035.png",
+      "bytes": 396013,
+      "sha256": "6aa27366a8460cf5d7d311e492532d271970157bf228b44a03fe09dd77718696"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-036.png",
+      "bytes": 440388,
+      "sha256": "3639210c507f1cba09b282a1357304627643e99c5bc56ac3a47853c81bc55c1a"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-037.png",
+      "bytes": 133487,
+      "sha256": "d3133c09891ed8510c793f6f28cce69a429de5c794e8691b1672847b2d1130e7"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-038.png",
+      "bytes": 403655,
+      "sha256": "d1abc3ea9b266e77e4b28f6c0db0c4e97a6a2411cc54fdf6a2a1f954ec2af230"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-039.png",
+      "bytes": 379830,
+      "sha256": "91fec305d8749fbb34d215bd75ee08c79a613aef35a12659b07fd47bad4419a3"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-040.png",
+      "bytes": 409552,
+      "sha256": "9bd475982679c974d0410a1da025afb2ffd2d4dbcb37d5d86d0033cb44a219bd"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-041.png",
+      "bytes": 372899,
+      "sha256": "fa67f6a03057e90bae1d87e8e3f3809ba164ddff97d4885d8e38bc4b1de863c0"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-042.png",
+      "bytes": 345046,
+      "sha256": "1ac23055111803790ed654c5b68c83492fd69db564b66b6b259a57ad4b976970"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-043.png",
+      "bytes": 445129,
+      "sha256": "72557cb2a9bd0908e5f97c68c118dd76d5c5d79171d22464f702bec0202bec47"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-044.png",
+      "bytes": 439701,
+      "sha256": "b99d0641ab4b8bd93579beb8c66719d2af9a8e740fdd43eaf04fc9884089fa19"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-045.png",
+      "bytes": 375917,
+      "sha256": "2f3c67d3acebe98ab0950d02ebfb21d6587b843460c1fae20ffd7694d3568261"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-046.png",
+      "bytes": 415097,
+      "sha256": "01422024798b1fda23f145df4d2ce9bcc2bc546c65f8f17dc40ff6dac4f55a2d"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-047.png",
+      "bytes": 435226,
+      "sha256": "f5931b81447e249e58cbcd8a248b2b059184d503e70ce095ba6d7d79f3561c4f"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-048.png",
+      "bytes": 425672,
+      "sha256": "0a474b23142268f85a09b829aea3006dbf9fe9198b46bfdb41df1952e248c337"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-049.png",
+      "bytes": 427683,
+      "sha256": "ef22eb1d9f0fed4a25c0edca1f41bf82a71cc621df9d853406799fc80438c3d5"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-050.png",
+      "bytes": 420109,
+      "sha256": "e629abcf038c7c335f403ee2ff5eaecff2bcd68eb283a41448d6eb9b4240e270"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-051.png",
+      "bytes": 384171,
+      "sha256": "967d11ac05401a15a0cb285e539487ee1ed5f5607b1db71203eb4d9013093037"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-052.png",
+      "bytes": 427017,
+      "sha256": "b7b5c980f4af320b5f083162bf9ad33c08309250c15ef67fd30f13ec953a5d34"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-053.png",
+      "bytes": 453004,
+      "sha256": "c3fbb14c8633188b5e1ef8cae2403addc6ea78f93f13c113674a8b634beaf251"
+    },
+    {
+      "path": "casebook/pages/v2-01-ohou-mobile-054.png",
+      "bytes": 255073,
+      "sha256": "d3f2bcab5a413a5d13b2e2dbaa0888c0a781be15c98bc015ccbc34587cb8ad30"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-000.png",
+      "bytes": 61517,
+      "sha256": "a33cb3dc58c309f9f3d10beb2e8cc5b5638670ecb0ece5965bb56e77bf502819"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-001.png",
+      "bytes": 2511370,
+      "sha256": "aab607e587b24028fb72c70e9c9b26c40ab7f656edd9fa65efc055519e65ccd8"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-002.png",
+      "bytes": 2050090,
+      "sha256": "bfa87fe2a984bef2e7d86f8acd8bacacb77c1e7f635ba69f2736cf52246e2be1"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-003.png",
+      "bytes": 2498751,
+      "sha256": "fd9317b0d30c4edca27e8115bc1240e2efd307e8ab89ab2935a8612ea71f0dc8"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-004.png",
+      "bytes": 2842730,
+      "sha256": "d85721dfea1529ad95b6abf428484b7a98713133d9f4d5c09a0f3bf269d43425"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-005.png",
+      "bytes": 2341250,
+      "sha256": "0315c2f06e1ebc7612b814035a51db3598d7505782590cf6728bb589725b4c24"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-006.png",
+      "bytes": 2933960,
+      "sha256": "b48fc1d3fbbf08a51564037bd857cb09b7d9d4bc8cbd8e8858d0d115b09d64bf"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-007.png",
+      "bytes": 2215715,
+      "sha256": "8910ca5ec1a28e11c585e43aaf239536b56e2c0eafeef365915b648a184e2f04"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-008.png",
+      "bytes": 1806998,
+      "sha256": "a843129020689fab0df7264d9a624729499a0bab24d54d58cdb973d1b6a22ced"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-009.png",
+      "bytes": 2116893,
+      "sha256": "580babe49e7edcbaeb9cfb23057cc7ea790b55f11d29c3a0b0e5632e39e5e91b"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-010.png",
+      "bytes": 1459827,
+      "sha256": "1237d0ee42e65c6fac2d47135d3c2889a3f940861fa9c9ddd4d585e0351b40a6"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-011.png",
+      "bytes": 1801125,
+      "sha256": "fb59d7cfe36ba0ed7eadac547b44f447c1739e1dc725a05d8dfe6fb90655f051"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-012.png",
+      "bytes": 2039844,
+      "sha256": "a4396cc8a4c65f3bc2f3b9be588a22b719f070f30ef96ad7e6ad4143502b8873"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-013.png",
+      "bytes": 2477966,
+      "sha256": "7c6d0137f25b202b5df00ffa4bf5971a4d864db02c030927387341147e9a904b"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-014.png",
+      "bytes": 1397060,
+      "sha256": "b20b24f16599c0f2f5c16b27398937e77ed32ec8c26e04835b6177cb4828d7e4"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-015.png",
+      "bytes": 1691111,
+      "sha256": "a50ed790bc4d91751bad69f2b2f805f6b5a32553ba88098e3134d69913735405"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-016.png",
+      "bytes": 3932745,
+      "sha256": "8628380c88b8a9f7e0c16c308415f921da316ba7cd9db88f9b28febe4ff814f4"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-017.png",
+      "bytes": 1015813,
+      "sha256": "77a2fa07f855bb51f2fa17cee851581c453dc5b7c2a295b3ae925bbcbd411bbf"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-018.png",
+      "bytes": 1259545,
+      "sha256": "509d53cff369e9f7e9e8e8fa15067a2eb45ddba872b742d50365c0eea9a61359"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-019.png",
+      "bytes": 2037791,
+      "sha256": "db3a10cb79e19743ca7d47ccd7c76e23078f1c2686a7e35c7ad9d6dddfb5f0bd"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-020.png",
+      "bytes": 2039692,
+      "sha256": "9e85e444b5fde16035225f530df4fe85137448dd65af40e2d62ba30aab8fc08d"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-021.png",
+      "bytes": 2083850,
+      "sha256": "c24140603a9f9990664568869501efd7583fe0fb15b2b31bf97576f22efcfa91"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-022.png",
+      "bytes": 1820760,
+      "sha256": "7cbe84dba68be331933e355de600365b1ff70d22a3854722814da6b1364ba8be"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-023.png",
+      "bytes": 2238062,
+      "sha256": "c3ff803fdce87bb83900530cd309de6b1a4916abe12c372e8f8f96545410b4e9"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-024.png",
+      "bytes": 2063861,
+      "sha256": "001e17997c35f7a0990ce6f3686c28dbd2963c76107d84ea33ed3b252a1c95e3"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-025.png",
+      "bytes": 2159195,
+      "sha256": "446ae825ba14ee34944b4ba7fc5fa9fc87ae20603f40a7596fb923fd3753d49a"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-026.png",
+      "bytes": 3739590,
+      "sha256": "ae433dc3ec62b6e8a53f81bb99f0bb343dcbc5df6815972ca75c563b4fccbed4"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-027.png",
+      "bytes": 2705631,
+      "sha256": "3700e0fa4839656982d018bbd00ce5a08e3e2526f9eea37c7720454240aa910d"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-028.png",
+      "bytes": 3094953,
+      "sha256": "6a6c7124b9de31260617fcea6223c8423c0d696976ee48c1ed8f00d761a97c9f"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-029.png",
+      "bytes": 2503736,
+      "sha256": "66f1cba31582011bf334d89a0b7ff7c861d7996e3ca45867afd60a2cbd1f205d"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-030.png",
+      "bytes": 3093420,
+      "sha256": "8fac0344ab9a5dad4def1e6d46699bb0883d9c315e6525fe74219c19430a9dbf"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-031.png",
+      "bytes": 2414194,
+      "sha256": "1c1ab9590c053f46dffd741a646166322a079c4dfdd3aa0670c7ee89a65d0982"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-032.png",
+      "bytes": 2545912,
+      "sha256": "c745b688de2e5e49f1ee107e84ffdb13ff932ba7b7839e3ec65cfc7fcf89c9d6"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-033.png",
+      "bytes": 2589355,
+      "sha256": "9b2c2fa65df6edd8acade3e08aa0ed5a8c9524ddab0cb7600022b838e594fe29"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-034.png",
+      "bytes": 2893358,
+      "sha256": "1579cd87a85a75688d0a3ecd9a374f8971d8def30a1927c01d68083545ebd464"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-035.png",
+      "bytes": 2477987,
+      "sha256": "898d1e1dafc59df45f490db4eed593b5e932bef1442bf7977149a59e48115733"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-036.png",
+      "bytes": 2963836,
+      "sha256": "5507adbabd2ce1971503c415e155943b50ab1b4a422f9bb1506b5d235103f069"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-037.png",
+      "bytes": 2131723,
+      "sha256": "735e2db2857e78232dde8fec9f55f9438a8bf5113a379c359982179d1cde5d30"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-038.png",
+      "bytes": 2546406,
+      "sha256": "d6a8c8416d4b657b72efce53a1943773c188da0bc2a247083f70cfcd93a9ea56"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-039.png",
+      "bytes": 259294,
+      "sha256": "c316b6b2a313e9f74a5c5ce0c16e81a3c1398ff600e41b4e358041d127543fdb"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-040.png",
+      "bytes": 494563,
+      "sha256": "f8e27164436ac23c9aed8bf64142cd0b5dba03416ba722621c422630309071f9"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-041.png",
+      "bytes": 544240,
+      "sha256": "80ad8e4fd940ba8e1ddacfbda9b9af1679e9703017eb9c7edf53cefbc489272d"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-042.png",
+      "bytes": 586613,
+      "sha256": "54c5e5d16932bbb1a47e53bf9639eb4db35283d3a2160be5613b48328b1d4572"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-043.png",
+      "bytes": 534708,
+      "sha256": "00f68011e0042c2cfb8603d2371c8f32d31db131a92a09e53bde5c9a689a6152"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-044.png",
+      "bytes": 220284,
+      "sha256": "850f2a5b63fa240961495c69866c95e3c94f208858e1e4bdefac07b529899b67"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-045.png",
+      "bytes": 542313,
+      "sha256": "77dcab14e227b657448741efe38ab0fcec0ceab29261901e8263e41834ebb4f0"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-046.png",
+      "bytes": 469700,
+      "sha256": "d496afa1baa0b56d50334d2d512512f3a76c64360cf520967b4c6f9c872d5200"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-047.png",
+      "bytes": 498571,
+      "sha256": "56b693b02ea46b4dbc3ed03d5505fe355ae539082da29e74c04c4ac003d8c952"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-048.png",
+      "bytes": 453889,
+      "sha256": "e193681de23f6a250e279529c3953a5b7711e6fcf1d885a49b09b1d1fee0d8e8"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-049.png",
+      "bytes": 479326,
+      "sha256": "438ebff32876e213ce22abd7fd81e527330c25ed8c5535d1002b05394a296b0b"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-050.png",
+      "bytes": 465065,
+      "sha256": "0fab8288e690ed075b47245895d95a6c97b26a1a7207c59c6e617a65225ffe8b"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-051.png",
+      "bytes": 491789,
+      "sha256": "01aa6af4e65923d2e714dc4fbc91aaf3f7736e600c9903e4d6f0ac986e62c438"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-052.png",
+      "bytes": 516156,
+      "sha256": "c17386f5baa2f0806159bfdfa4325f0b67bfe5bd20473651033dcee0ede016c6"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-053.png",
+      "bytes": 529335,
+      "sha256": "c8a83bb68656eb5ad50ccee107cc4daed28ea40e60e65770067271a7744db217"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-054.png",
+      "bytes": 425048,
+      "sha256": "20b74433e40012497fceb9b8831c62479937a72d1fa94ad96a0853741b65261d"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-055.png",
+      "bytes": 218331,
+      "sha256": "4967345d39e02f77e23a856e6d0fbb481fdd567e6f9060f2cf8a2931fe6ecf6c"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-056.png",
+      "bytes": 463207,
+      "sha256": "3acf4b3ea3c713f1040fd88ab7526cdc2eb3689ed4ab453f95e66fe5e0bb5408"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-057.png",
+      "bytes": 220411,
+      "sha256": "2853dc156bb02ab99194e7142101ab4cbed93ea452dc7e401bbe48f27766fd9c"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-058.png",
+      "bytes": 460319,
+      "sha256": "92332ca4cbcb1b1adfb43dc1442c83e95490f8f727c757ea8501792b2f5ba5d5"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-059.png",
+      "bytes": 226309,
+      "sha256": "28c876e60105843079429284676888bb4c61cb76cb7552c500612631cdf096e0"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-060.png",
+      "bytes": 425495,
+      "sha256": "d0de29dbb470a03554477a741631266f08404b5a4a82a79a2b5968d185487d94"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-061.png",
+      "bytes": 230148,
+      "sha256": "894af72a19d8e8cb2af2321c576b47707215e7bdb270910322f5a74117be6237"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-062.png",
+      "bytes": 563431,
+      "sha256": "f5b3412d8b5553bcae7427f2d70338ece3e52face017ffd2a8ec74311faec200"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-063.png",
+      "bytes": 567555,
+      "sha256": "edfb58b6b7dc8c159d90079c22fc83e6558f9f365abd69d2b379522f38606557"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-064.png",
+      "bytes": 557180,
+      "sha256": "8a5e0c0840f21896a362f4a8bf87815f569f4642456fa3cc7ebff815dda2a622"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-065.png",
+      "bytes": 561414,
+      "sha256": "509e57e192de5e546f3b73207c0cf81373c0f17ca33f1294053249de7d0f779d"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-066.png",
+      "bytes": 498721,
+      "sha256": "e2bc8f5807709d7a343fd384da89542b5dfda6b3d6abe331a6c5a4c5dd17f3d7"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-067.png",
+      "bytes": 514145,
+      "sha256": "553b86a4f0aed296e9d7455975fa677ccb2d6701327b8aa555ffb90e05c319f5"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-desktop-068.png",
+      "bytes": 271979,
+      "sha256": "34a23c13cbb2aaf90dce94b48c425c3ff5df8469640716d6657a9c139f62efab"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-000.png",
+      "bytes": 55328,
+      "sha256": "a031faf231203762c944503926e703501c3671c38fc8ac2c46ae76ca2d35ae68"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-001.png",
+      "bytes": 2185255,
+      "sha256": "f4605a77353aea12d45f7a35a305eb4cb0ef5e1c857a5846fed84c9c7f0a2b95"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-002.png",
+      "bytes": 2111105,
+      "sha256": "38ba1872cb9698da9c2d0ce0d8ab467bdb85aefddeb8e541a7b14e044dd9d98b"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-003.png",
+      "bytes": 1848488,
+      "sha256": "79cec44795cede3b36c4ea76b3a8780f479774bfb151f07e0cd1f458da9f7e5f"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-004.png",
+      "bytes": 1874366,
+      "sha256": "0f4daf7c877cb3e491eeeeb4c65ab1952c04f868592f2691fef7e3799b20697e"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-005.png",
+      "bytes": 1977391,
+      "sha256": "f15d0798a17ee8f7fa8aeeab2096f1cd750bc432170eaedf4066cca33880dce0"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-006.png",
+      "bytes": 1255878,
+      "sha256": "ef8ae414929528b2d1d4515a709a3d34c29f38cb7c6300fb4aa6e385ee52d1c5"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-007.png",
+      "bytes": 1995590,
+      "sha256": "404545cc011a7a1a93fbcf85bfa4ab39d39a95b6ee91c79f9f7efd555c997a09"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-008.png",
+      "bytes": 2647108,
+      "sha256": "5edfff1e84a0bd5a0e95a9e03a962b599cec16b1a8c1a89f1cbcb60e4537bfad"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-009.png",
+      "bytes": 1663788,
+      "sha256": "6382bf1a2eda7a57d90de476c74cbf23d50ec07edd816fbb187180d209f45c46"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-010.png",
+      "bytes": 2614089,
+      "sha256": "b3fb5354380120ab350e7416d232e67a5b31a19279ba91511c5540b2f901a050"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-011.png",
+      "bytes": 2729006,
+      "sha256": "95ef8c0eceeeed24be379df3f858a704aeee99e0d12e07ce22820504eb4962ea"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-012.png",
+      "bytes": 2905559,
+      "sha256": "55c13fdd23ec188debae5664c5d7e1d4d4bed04e48b6d479607c22ac21858862"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-013.png",
+      "bytes": 2695643,
+      "sha256": "a17d085866c529b06486849cdaa96dc4500d08a61ff4773acec0e5d7ec7d9448"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-014.png",
+      "bytes": 2258087,
+      "sha256": "86f8a683b38a41528f3335f0a21290e238214912c7fa9326e3f39a711ad9043b"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-015.png",
+      "bytes": 2204867,
+      "sha256": "d24bd33676681c4901c072617e03029cfc72d6ec6487e84f315ae350c28914aa"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-016.png",
+      "bytes": 1919134,
+      "sha256": "b7785eb69ac54c2bef59562777ac7409e51575dad130f9beb9ca2e7fd03a3e00"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-017.png",
+      "bytes": 2150367,
+      "sha256": "388a9e7618e8ff172a1b7371be3e986afdb0328404d1d5ff504e7eeefbe01b1e"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-018.png",
+      "bytes": 2445828,
+      "sha256": "9f75dc7eb296d00bce16a4312e72cbe955d044794cb04671606b1bd97fce5964"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-019.png",
+      "bytes": 2331820,
+      "sha256": "40d10dea45176314397beb1f1a9507822506490bc44bc3331217b47e0a5c5c47"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-020.png",
+      "bytes": 2589144,
+      "sha256": "38b0e29e3830dfb68bf9625a32f8470b93dfc5dbceaf82790e6f9daff3aa3ea3"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-021.png",
+      "bytes": 2968651,
+      "sha256": "be4ba2c1f2603ea533493002239a684ba392f3e3530ebeb7be4a98569909ee49"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-022.png",
+      "bytes": 268957,
+      "sha256": "83a8f5a916ef472df7ffa54d867aecf9c4b22d15389cc7bdf33cc4a71123ed59"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-023.png",
+      "bytes": 527979,
+      "sha256": "db4d173ac8c51c0680ea17467eed93d2793929e773fbefaaa6bc3800cc6a1bbf"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-024.png",
+      "bytes": 449886,
+      "sha256": "168015ef33b3065c0060de47c8599106ddf3ae0943a0d79dd0ed38c261ac7a2a"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-025.png",
+      "bytes": 201094,
+      "sha256": "2c645acf65882adb15e43fbed881decb767641b9442b431fbf4ca5e5918f22e1"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-026.png",
+      "bytes": 492312,
+      "sha256": "918552f9291895feb4a2a8f49cf9d9d247fba76e86e364c80ba2fb80d9e1fb5f"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-027.png",
+      "bytes": 209833,
+      "sha256": "0ebbf12725a4b7a6980e975fc1edea94291bae952da1e874610564f410fa069c"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-028.png",
+      "bytes": 413018,
+      "sha256": "33dba183ab5f99a5ced5a11b9c6ad06be13c3c71247198ece8ea64f593e8e73e"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-029.png",
+      "bytes": 382458,
+      "sha256": "e2dd61c6307044d7ac709d8a12751bffac17a23a7da7ab2e5118a45522314119"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-030.png",
+      "bytes": 414896,
+      "sha256": "d12a3e33da19e3137ef66fb9c3e873656afef39748b590ba9b1d8316770121b4"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-031.png",
+      "bytes": 208320,
+      "sha256": "b3f955a0f9bfebeafd2dad2198c8744b49317465860d117c605e41cc18006998"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-032.png",
+      "bytes": 346722,
+      "sha256": "5064839f1556c330939a6a5ecf2d2f2b57d2e23fdc62e37fc34ac4b2c12d48dd"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-033.png",
+      "bytes": 212172,
+      "sha256": "c61ee60eb29815740d9ffd32432f91ef3a7151eaac0e510ff81018ac8656d55f"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-034.png",
+      "bytes": 378979,
+      "sha256": "6bf4769dad68d6cd67b3f51ed25a5775260e2ea9d6f3339b6fb8294a2cc555df"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-035.png",
+      "bytes": 208209,
+      "sha256": "afba08ff4d9fb2fbca75c2444fc7d78443c9d268dd7909d77ef79b82278199f0"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-036.png",
+      "bytes": 328601,
+      "sha256": "1a67a40e6b976b1ef7b8e7c5786eb088dcd73f210be4b0c66d2f0f234797bca3"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-037.png",
+      "bytes": 209841,
+      "sha256": "88655f5bb10189719da2913c994054d8e8d6b68b187e3ea008a2d0f8c3bf55c3"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-038.png",
+      "bytes": 362882,
+      "sha256": "69f3521ad1b2e94b765498d39526073800923943fdd79ba4a7ca7bcc720c0590"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-039.png",
+      "bytes": 205724,
+      "sha256": "b6bba4bdb3fac3469fc0c1c8a09097a17b9a42bcdbb24e480f45db13b99813be"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-040.png",
+      "bytes": 343808,
+      "sha256": "84b2bcae5e21d960aaf149c59a91b091a22c73896fc6de149fcbb0d9ad433900"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-041.png",
+      "bytes": 209614,
+      "sha256": "85079a96ba93162bf02193a9775e1c724bac206828216719e2e3c93661c795eb"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-042.png",
+      "bytes": 371448,
+      "sha256": "f6703c36688a1e42d0c0368d40487824f572b4f85165fe6db161936b33beda5b"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-043.png",
+      "bytes": 214447,
+      "sha256": "b366d4d7abd6918612d90e2a3dfded5e6394ecdffddc50354b714eb4a7b6f253"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-044.png",
+      "bytes": 372791,
+      "sha256": "3ef32a3cf27eb14a50fb355763d18e6374351cc26f9e5e8cfed2c43e271a64cb"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-045.png",
+      "bytes": 215732,
+      "sha256": "3d073f44652280afe9c2b93610975d1878d3b4aa7235162c1b3a344c50ae507d"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-046.png",
+      "bytes": 390379,
+      "sha256": "7bd973b59bca22d6535af8f7d6d2c7d5774a8fdb39fe6bc9a18dce0fd40a07cd"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-047.png",
+      "bytes": 221916,
+      "sha256": "785bf4f47f595e1486ac187bd3a352063495beab9ef5d7cd513783edb9750665"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-048.png",
+      "bytes": 445962,
+      "sha256": "b396559a63bd00ac5956fdb54d0c0f7b944368c6f9a46df6164ca8e9b9e175bb"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-049.png",
+      "bytes": 221969,
+      "sha256": "66d561f703487e8c08bc2b42258f8517bf12eb724bed00b3f19318d7919c4de8"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-050.png",
+      "bytes": 484698,
+      "sha256": "05b764968286ef3b0a552caa29ce29b6475f3ca9819522ff1b437961b365c5cb"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-051.png",
+      "bytes": 224626,
+      "sha256": "b558064847729dc673afe3e83815c88330115f5de05a32abfbc763c569041d4e"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-052.png",
+      "bytes": 484726,
+      "sha256": "d55005c8db45e50519b2bb3fb5f4cffb429b6ef36c565c38c927b9bf3cd5f4fb"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-053.png",
+      "bytes": 227808,
+      "sha256": "82f25f763dd00c506b7d9090f4e5dc1b394a4d9e3946ea3c674beceaca7d0b51"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-054.png",
+      "bytes": 450916,
+      "sha256": "c20e6a804a993f311e3bb8d2e7c1fefd813b583d778b4d3812809c75e5610f3b"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-055.png",
+      "bytes": 224037,
+      "sha256": "a2cbe08bd979c611b3a51d0054fc939ab898a716caa381fdba6624088d172e0d"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-056.png",
+      "bytes": 449529,
+      "sha256": "fc910673e13ab2d57f3399db991c8e6b6ade13254ec478e7d04dee752f90c3ae"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-057.png",
+      "bytes": 226216,
+      "sha256": "7e87d0d83b821301073c1e079ed14aecad03971f314db3f6ae225c376bcca505"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-058.png",
+      "bytes": 459251,
+      "sha256": "93b7f1ceb4adb2e74c74513d18ac529e9cebacc1484eaadea59b528425d54e02"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-059.png",
+      "bytes": 225503,
+      "sha256": "2a39a0baa76ef3b89d69a7afa4661a4fb668806a6db59a0904861dcfbc707b1b"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-060.png",
+      "bytes": 448135,
+      "sha256": "cf4a3f09bdeb3810ee6f222da1fa3a86aef2821ad03d07e14ce431dc21d8ba46"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-061.png",
+      "bytes": 216212,
+      "sha256": "c2415fd67046c544a46a11a21706b8002289723d547f427dd65163782ee16f9b"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-062.png",
+      "bytes": 457305,
+      "sha256": "24f60b6bae2b1c3371378fddae03d8fdef95036d533962c04eef676c9c0c0bcd"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-063.png",
+      "bytes": 219564,
+      "sha256": "6038f612927d2ca4e873d6af4ce51e6d57fb966f177f4f2cd630a86056e3998b"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-064.png",
+      "bytes": 367462,
+      "sha256": "25d718b99512d516e75392779985f9e3761840e4742c095c70016a8ae544e7fb"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-065.png",
+      "bytes": 226425,
+      "sha256": "ac8ab393e857826abafeb7fd31f922d4866d78dba2215a6f790e4b2d89d2ade6"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-066.png",
+      "bytes": 395779,
+      "sha256": "15963bb1bb200000013dad5938b66bfc84c27c3e6a5ebcbd9ae1017f203213fa"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-067.png",
+      "bytes": 230264,
+      "sha256": "aae09aefdb7e2c51f84113c7929832c9485c84185072b4cfcf2722645ef6bef6"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-068.png",
+      "bytes": 334562,
+      "sha256": "e802ee0e98b477705b94a43a8042362865e77287028d3c73db98a564d070bd17"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-069.png",
+      "bytes": 251737,
+      "sha256": "cf0baf1dec42058997b83370d6ff75f775377e4d3f471b9718f4095fd63e6bf1"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-070.png",
+      "bytes": 342256,
+      "sha256": "783e68dda12664b2ac433cef13458718a74a49a8a4b786959229208822e73b5f"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-071.png",
+      "bytes": 224537,
+      "sha256": "c3900ed9004a8c5f1d778b9b272643ff184c5f10176c67a536cefbe114405cc6"
+    },
+    {
+      "path": "casebook/pages/v2-02-youtube-mobile-072.png",
+      "bytes": 285532,
+      "sha256": "b988f755ba456b222f70b2f5c4ccb1d053476a5f0b11efd3a1413dc215140d7d"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3736,
+      "sha256": "bc35b199ce8f54d1b83aa18d1609fe0005ff8bcdb895a45a296d017a13fa2207"
+    },
+    {
+      "path": "licenses/leafthrough-LICENSE",
+      "bytes": 1070,
+      "sha256": "222db1d4a4a7071a0dcf0de3717447b483f4c7b737c53aef4ba18809fbad75d1"
+    },
+    {
+      "path": "licenses/three-LICENSE",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-cart-desktop.png",
+      "bytes": 1658610,
+      "sha256": "1a66bbb525eb78d7da5b8b15f3fb0ec55e4fd59d285a995514d86948f92cce88"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-cart-mobile.png",
+      "bytes": 649702,
+      "sha256": "3821a7da8962a97c0d09c6594aaa9067f6c4ff1952fd51e4a700206842071a40"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-category-desktop.png",
+      "bytes": 1803218,
+      "sha256": "d11647f62b44345a427f579242a5e72ae51c0e8aefb6373821d81b5c7a9df42d"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-category-mobile.png",
+      "bytes": 597619,
+      "sha256": "5d83690a4420c4fb608afad07e6b5b5783a72bdb6ceba6882da98e6f5a9cb23f"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-deals-desktop.png",
+      "bytes": 1170702,
+      "sha256": "2bb387ebb72660f868b6212b4e28b8c7d878efbb3d2a6b9289c1acb5c0a272f8"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-deals-mobile.png",
+      "bytes": 442296,
+      "sha256": "03aae6440d09a43cbef4f4a80d8929e481a3817a631926e6eda91b645498cb51"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-delivery-desktop.png",
+      "bytes": 1878275,
+      "sha256": "ec9998d530cda7172d68b66b5a6f7003a985baa68cc39a673063614ce652515f"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-delivery-mobile.png",
+      "bytes": 1171799,
+      "sha256": "f16352891228a0fda3a54784c0b27a7c46b9f42a2c838a441c6b9eb9106b10f8"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-exclusive-desktop.png",
+      "bytes": 1269146,
+      "sha256": "ce03a86689f5464e6ad1aaafe2d2afcfb0dac5597e4bdf158b1f9f0e366cec1e"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-exclusive-mobile.png",
+      "bytes": 862592,
+      "sha256": "1ba764e2ecf91428da68836cfbf001d1940872e7965f2c10f313a08929cbd697"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-exhibitions-desktop.png",
+      "bytes": 1521445,
+      "sha256": "71c77fc320fad03358f6ab7f1bf87bec30cdbdcb6270589927538b6f78291ccc"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-exhibitions-mobile.png",
+      "bytes": 477713,
+      "sha256": "186cc5ed2ba9eb3937f2d1663cfda20087a68ea480c4569346d72d98b0e96c6f"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-home-desktop-scroll.png",
+      "bytes": 1853589,
+      "sha256": "aef81dc16bb69ce819e8f5bd45447e0bad592421b7b16244cca6c937e57a4066"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-home-desktop-up.png",
+      "bytes": 1847184,
+      "sha256": "51077b035ce0a1e25ba829dc6ef7c6fb4c47bdadbb20f156d7e6b1d342feeec7"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-home-desktop.png",
+      "bytes": 2378976,
+      "sha256": "8efe2ffe6a482eaba968c20566388802911008b3b78c11ace61b02c8870aaa16"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-home-mobile-scroll.png",
+      "bytes": 723253,
+      "sha256": "1b50f1d33e08201b2d0f705d390347aadfa7372bab9b16acaf6a129b86b89260"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-home-mobile-up.png",
+      "bytes": 675220,
+      "sha256": "3e4542021b97d74c47180b4bc25c74553c75ed99de13ce9c08957731639a6101"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-home-mobile.png",
+      "bytes": 630557,
+      "sha256": "182ffdb46b0f9a03339728830565cf5698adfb075dccf8bf35a925230f7c6963"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-omart-desktop.png",
+      "bytes": 468634,
+      "sha256": "3dc194d2e171d9c96ba968f018c6d450e12c33a582781d24a9e92fbba7eebc07"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-omart-mobile.png",
+      "bytes": 262840,
+      "sha256": "5710b99fdff67474c16fb5cfc6160fbff3e83fa65df78f7b2caf24530ad3e87d"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-product-colors-desktop.png",
+      "bytes": 983232,
+      "sha256": "642f2436b8496cea7dbd8836217ec58f951dcd1fe8aa171e585b6775f5396032"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-product-colors-mobile.png",
+      "bytes": 282713,
+      "sha256": "1abad3c0ec754ae80ff631092f9582edecdbe85ff71eeb853627768229f19859"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-product-config-mobile.png",
+      "bytes": 272152,
+      "sha256": "ad2941f723066c5101639b0ed3eb0a9cff4dadc344173ba0a0975b05f79b2abb"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-product-desktop.png",
+      "bytes": 1565379,
+      "sha256": "67b13699b68c8ec3134c5efa8e6524eb7f813cf884373ed131873287579fe821"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-product-info-desktop.png",
+      "bytes": 816466,
+      "sha256": "51b428055582bd9fb5e34876c1fdeab9fd6d0079f593667da47669588b4b6e73"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-product-mobile.png",
+      "bytes": 689047,
+      "sha256": "0119996a3088c70ee5e5f1decc657d31cc89dd8052ca05e895fd08744cf26983"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-product-options-desktop.png",
+      "bytes": 1113272,
+      "sha256": "6979b42a022a1cb824779d865fbc4e37ef481e422f889aaaec6809597a15eec1"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-product-options-mobile.png",
+      "bytes": 315752,
+      "sha256": "10e445d1fbbec150eebbd754892ca01b100d41ea3c7b85348783fe20486030bd"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-product-reviews-desktop.png",
+      "bytes": 219393,
+      "sha256": "1561fe1f5978e4cc378f81dc876b176528172ede35e9d6ef9720ac3440bd3c8a"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-product-reviews-mobile.png",
+      "bytes": 124359,
+      "sha256": "dd6d4f941e4744761b433919f1ed4ef393a302a90609800a1b566e064c11aae3"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-product-selected-desktop.png",
+      "bytes": 899927,
+      "sha256": "76ad08ef5272411f094942aa687b497081004a121f0ee27fdabf74606ceca2f0"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-product-selected-mobile.png",
+      "bytes": 295799,
+      "sha256": "67378faf9bc0b25688a70f1cd3b68b5a676f995ecf4c86bf34e25f1f3559420f"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-ranking-desktop.png",
+      "bytes": 1852122,
+      "sha256": "afb3ce27a2941832aba4f692cdce7071808617fedb88ebd4ee1f4899cf303d04"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-ranking-mobile.png",
+      "bytes": 477782,
+      "sha256": "31d0d754efe6704688f2532786e71f9a22b7ba2f48ed0c1f1a608f37126067f8"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-results-desktop.png",
+      "bytes": 1338737,
+      "sha256": "271fc4cd400391dae7e5bda82f30c613d2d14ff396f954b63b331e6e53028bc8"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-results-mobile.png",
+      "bytes": 413647,
+      "sha256": "f25b086525cb8d57e6404c32ae16dc464f20acbba3eacb5206d6c949570960e1"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-sale-desktop.png",
+      "bytes": 1877261,
+      "sha256": "0d4c611d3ee049811adb5a50bc26e845af3d876bd35ef0d5d05f160b5c94c0c0"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-sale-mobile.png",
+      "bytes": 876825,
+      "sha256": "565e1b1fceb87b7d66e301ab34ad21cd011181dc7299b2ff9eddca001411ab86"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-search-desktop.png",
+      "bytes": 1632700,
+      "sha256": "f5614a1bba6045ad90a3518bc5a4ab7931a87d63ce98b14ebf9a913232f47378"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-search-mobile.png",
+      "bytes": 34522,
+      "sha256": "306cf5d773924fb479c974a739e7028168de924041c9feb5e0bbd2cf8ab2e0ff"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-showroom-desktop.png",
+      "bytes": 648823,
+      "sha256": "ada25c5000a76d99fe06ec75246dcd5bdb680d496ff8f9cbadc257e04c072571"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-showroom-mobile.png",
+      "bytes": 398730,
+      "sha256": "c8c3d13162d51d2c7514cc4eb4b16907a5c7be65bfb70bbca5aa1537d109ccd7"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-sofa-desktop.png",
+      "bytes": 1780836,
+      "sha256": "347e0bc4c9447ba47e0ab6de3a7e4d8b8aa1dcd4aee8f0c716cee29b9b324e0f"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-sofa-filter-desktop.png",
+      "bytes": 753804,
+      "sha256": "24839279ea5e7933ce201b22704d523c0d76fb559391b06b0eec0dd350aeca8a"
+    },
+    {
+      "path": "reading-room/captures/01-ohou-sofa-mobile.png",
+      "bytes": 796218,
+      "sha256": "a2b9b32d7b77acfa3a18fc3024e01914c0206276f9a81bd2177332f3fd981b26"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-about-desktop.png",
+      "bytes": 1443577,
+      "sha256": "c2eb65e0b0af557fc644cecccbf8624217841c0b814a202058fed7a121972d3c"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-about-mobile.png",
+      "bytes": 257104,
+      "sha256": "cc8c1093a9c30cce2f2b042a538445e7b824326052c74e6bb1b54397705e37f2"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-home-deep-desktop.png",
+      "bytes": 1979323,
+      "sha256": "df1c4b302247a46e24c700d2f988c3ce6b9413ad1e5aa5385c1de1046c7df5a0"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-home-deep-mobile.png",
+      "bytes": 661702,
+      "sha256": "e988b5a8b2505778faed8f7564ec7fe3ea9b953e02a280dff1759ef4804995ed"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-home-desktop.png",
+      "bytes": 1755123,
+      "sha256": "c8c60956c5ae3ceff15b2d48683c0a641dd52bbbc90b69ace0328f978599a5c1"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-home-expanded-mobile.png",
+      "bytes": 815824,
+      "sha256": "2d6908f3464d0c9098a4d7c974b7439265dcf9f0a317a2c4db904ea3d5bb1ce6"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-home-mobile.png",
+      "bytes": 627524,
+      "sha256": "1215bca24c52d646117053ab89f3c005fbb21aab043d1905307181b7ecbbbb5f"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-playlist-0-desktop.png",
+      "bytes": 1472647,
+      "sha256": "72acd650d4423aec2d872eded377b265973bb0f7548c57619f1f593863fa111d"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-playlist-0-mobile.png",
+      "bytes": 752647,
+      "sha256": "38e80e7a274b28209668d4f8ba0111b8494efe2873c505c52f616adabc24c679"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-playlist-1-desktop.png",
+      "bytes": 1384639,
+      "sha256": "f12cc2ffe17b8b838fa59570dfb03db55d030caac1047b25aacfb4525c0e8191"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-playlist-1-mobile.png",
+      "bytes": 788212,
+      "sha256": "5d7733b4a7bf1ae23672f2029671dbed2e34923abf1080c980ffd44c970a7096"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-playlist-2-desktop.png",
+      "bytes": 1529954,
+      "sha256": "56b801dda9edf56d294fc2e60becafaf52a44ef96657b254ea7666160090c479"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-playlist-2-mobile.png",
+      "bytes": 844807,
+      "sha256": "3f21069428563a9c09db6fa6c076a019ae3d6e5824fcb7c6831ecb2814bd4265"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-playlist-3-desktop.png",
+      "bytes": 2354139,
+      "sha256": "6d3d61bad6e6e5ccd880a7d81d5582dde298253e5c0617bf3c911b280cf006a8"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-playlist-3-mobile.png",
+      "bytes": 853065,
+      "sha256": "1dd6eb9b85e6f0aa92a705fe20d3274f6a08c5dc909c17518cd660eeb404859e"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-playlist-watch-collapsed-mobile.png",
+      "bytes": 786509,
+      "sha256": "1f87dabdd686741e0300295eb19560a097127f9788c4f36bf72fd14064de10bd"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-playlist-watch-desktop.png",
+      "bytes": 1840972,
+      "sha256": "aad830cdc0af7d96c5bc828184daf2552d3fb251ae7ac79e39ab4ccb73a5d428"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-playlist-watch-mobile.png",
+      "bytes": 691129,
+      "sha256": "3beefce5508c0569c25e2c09c5d331c7993d72176dcc80c4ca7c930a59957cc5"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-playlists-desktop.png",
+      "bytes": 1513092,
+      "sha256": "92576b3ae5bbfab131084cdfb93f71dae3db30da801f56d5c5767ff5a66dc46d"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-playlists-mobile.png",
+      "bytes": 515555,
+      "sha256": "c1749244b9b8a7ed2a473724fb6e7719968c730761863026128fcfbc523d4a00"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-posts-desktop.png",
+      "bytes": 1334305,
+      "sha256": "b46c5e0e8a1546f03d44aaa82f0d9a2e08a7b9018caa3923de0e0716700843be"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-posts-mobile.png",
+      "bytes": 577660,
+      "sha256": "8f6c5c73710aef24a56ea91fed8a3e9bf8e549b8e3fdc774a105b44ec53d3600"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-search-desktop.png",
+      "bytes": 1419067,
+      "sha256": "92aba01ab2a93497f9b904c1bda33790c218ed595a49bea26a6f1b9715e1e682"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-search-mobile.png",
+      "bytes": 517297,
+      "sha256": "be4d528e15b56d51f29b8e99b42439adf9451d3ce9321ec54de2a89ff4facab5"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-short-viewer-desktop.png",
+      "bytes": 884580,
+      "sha256": "45e299395b11c38390faae4fdfc158feb14ec9483a208099f12b0de551237f82"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-short-viewer-mobile.png",
+      "bytes": 583805,
+      "sha256": "d0f6ff87a2a311e94c4937bc8edb880dfd1d54b6d2a514e19c4147ebf94459a3"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-shorts-desktop.png",
+      "bytes": 2123002,
+      "sha256": "59cf010bf4f9e21333273541d680d517cb631e24c5fa0404a0272d9f59afba48"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-shorts-mobile.png",
+      "bytes": 540946,
+      "sha256": "e6e5a9655dfeaaf836ed8b4bb11cc1cbf8c9f404b299f05a50e2437ae56b998e"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-shorts-oldest-desktop.png",
+      "bytes": 2215352,
+      "sha256": "772b3c89f068243eac172b6880ae7fdb5a4977724f1b7b22529dff6392720fc8"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-shorts-oldest-mobile.png",
+      "bytes": 650099,
+      "sha256": "2412b024228a1eea88f806ff9e9bb43899ed2b67a5cddfe1ab0432c0a37666ac"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-shorts-popular-desktop.png",
+      "bytes": 1980919,
+      "sha256": "9d996abd80c798e2ffd83129058ab85c03146c3f451d56f2bdd74e17b482b10c"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-shorts-popular-mobile.png",
+      "bytes": 567451,
+      "sha256": "a336621a76c22e6e7e29f2e7243fed83d42a8775d4ddbd80e5117f2d78608738"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-videos-desktop.png",
+      "bytes": 2098299,
+      "sha256": "fc3eb805e20117178ffc2e2027c3e4ac6a05899b65bce8c887b12c27975fe2bf"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-videos-mobile.png",
+      "bytes": 554418,
+      "sha256": "9e8226683c2a7297dee4520decf1eca71d595c1683298191f37d8c5954b562bf"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-videos-oldest-desktop.png",
+      "bytes": 2204640,
+      "sha256": "9f6cc40ea05aa7def650c95178cc52112e0ea0a3991b749ee7a8381a7e3ec3c2"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-videos-oldest-mobile.png",
+      "bytes": 581251,
+      "sha256": "dd08387b63fdefff416c2bf6d6a531376a02fa9aff083d25fb1c6a24a8ea83cb"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-videos-popular-desktop.png",
+      "bytes": 2282549,
+      "sha256": "48a2fa485427990f23d592e202ca14bbc4fa9e181a717d9d8addc84faf5394bc"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-videos-popular-mobile.png",
+      "bytes": 594335,
+      "sha256": "5395fadc09e2a9c89d01031384df7cb95c339f4293ef5b66d1c8395f6dc1fd58"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-watch-desktop.png",
+      "bytes": 2277263,
+      "sha256": "e62e0fe2d7b93597d60f68d6b9d20956765453539f193075c183288b950b808b"
+    },
+    {
+      "path": "reading-room/captures/02-youtube-watch-mobile.png",
+      "bytes": 796659,
+      "sha256": "d6c27bdf2100a45acc1d2f8e158778f9919c57a6888188a1b1ce0ab5e8fa2f75"
+    },
+    {
+      "path": "reading-room/fonts/KoPubBatang-Bold.ttf",
+      "bytes": 6658508,
+      "sha256": "e21f1202062cf8a76173cce5aba07a88b79ac21b78aa885dc5c9e28dc1b672ac"
+    },
+    {
+      "path": "reading-room/fonts/KoPubBatang-OFL.txt",
+      "bytes": 4468,
+      "sha256": "9c56b4e2e4e922cc37e19e1a9e2e1128beaa17a812e1b67c8ac371b0fb57ae03"
+    },
+    {
+      "path": "reading-room/fonts/KoPubBatang-Regular.ttf",
+      "bytes": 6536312,
+      "sha256": "e7e51c6d8d1131d8dab207ad8da64be861070700b20b19fcb4cd13556d0cc27c"
+    },
+    {
+      "path": "reading-room/reading-room-crossed.png",
+      "bytes": 1515771,
+      "sha256": "ded56969ef350eb7dcc3c2a552fb5048889229832ce33030205592e2e9c7355b"
+    }
+  ]
+}
